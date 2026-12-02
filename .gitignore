@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+backend/logs/*.log
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/dist/
+.DS_Store
+.idea/
