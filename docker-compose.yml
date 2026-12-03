@@ -3,6 +3,8 @@ services:
     image: mongo:8.0
     container_name: comp3123-mongo
     restart: unless-stopped
+    environment:
+      GLIBC_TUNABLES: "glibc.pthread.rseq=1"
     volumes:
       - mongo-data:/data/db
     # MongoDB is not exposed to the host. Only the backend and
